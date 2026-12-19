@@ -4,15 +4,18 @@
 
 ShotMint is a minimal, native screenshot and annotation tool for macOS and Windows. It lives in the tray: hit a shortcut, pick a window or drag a region, annotate right on the shot, then copy, save, or pin it on top — no main window, no separate editor.
 
+![ShotMint selection overlay with annotations and floating toolbar](./assets/screenshot.png)
+
 ## Features
 
 - **Native capture:** ScreenCaptureKit on macOS 14+, WGC/Win32 on Windows 10+.
 - **Region and window selection:** hover to highlight a window and click to select it, or drag out a free-form region. Resize with eight edge and corner anchors, drag to move, and read the live logical size while you drag.
 - **Floating toolbar:** an icon-only dark capsule that follows the selection and keeps clear of screen edges.
 - **Rounded corners:** drag a slider (0–64 pt, capped at half the short side) for live preview. Selecting a window shows its detected radius; with unlike corners it shows the range. Four pixels outside the corners become transparent in copied, saved, and pinned images.
-- **Annotation tools:** rectangle, ellipse, line, arrow, pen, highlighter, mosaic, eraser, text, magnifier, emoji, and hotkey keycaps.
+- **Annotation tools:** rectangle, ellipse, line, arrow, pen, highlighter, mosaic, eraser, text, magnifier, emoji, and hotkey keycaps. Lines and arrows snap to 45° with `Shift`; arrows also come as polylines (click to add corners, double-click, right-click, or `Enter` to finish).
   - Rectangle and ellipse default to a transparent fill; each button previews its border color on the ring and its fill color in the center, and the checkerboard swatch means transparent. If one side is already transparent, the previous color moves to the other side so the shape stays visible.
   - The highlighter draws freehand by default; switch to rectangle highlight for a borderless translucent block.
+  - Mosaic covers a rectangle or a brush stroke, and can blur with a Gaussian instead of pixelating — one strength slider drives both.
   - Text supports font, size, bold, italic, and color. Double-click to re-edit, `Shift+Enter` for a new line.
   - Emoji opens a built-in panel (emoji, gestures, symbols, frequently used, plus automatic recents) — a system emoji picker cannot show on top of the fullscreen overlay. Selected text annotations can be extended directly.
   - Keycaps: pick the tool, click in the selection, then press the combination you want to show (e.g. `⌘⇧4`). Labels follow the platform (`⌘⌥⇧⌃` or `Ctrl/Alt/Shift/Win`), single keys work, double-click a keycap to re-record, and global shortcuts pause while recording (`Esc` cancels).
@@ -46,4 +49,4 @@ Capture shortcuts can be changed or cleared in Settings.
 ## Platforms
 
 - macOS 14 or newer (Universal build for Apple Silicon and Intel).
-- Windows 10 or newer, 64-bit (cross-compiled; on-device validation pending).
+- Windows 10 or newer, 64-bit.
