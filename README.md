@@ -1,5 +1,7 @@
 # ShotMint
 
+![ShotMint — native screenshot, annotation, and pin-to-screen tool](./assets/og.jpg)
+
 [简体中文](README.zh-CN.md) | [English](README.md)
 
 ShotMint is a minimal, native screenshot and annotation tool for macOS and Windows. It lives in the tray: hit a shortcut, pick a window or drag a region, annotate right on the shot, then copy, save, or pin it on top — no main window, no separate editor.

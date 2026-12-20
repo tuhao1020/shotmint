@@ -1,5 +1,7 @@
 # ShotMint
 
+![ShotMint——原生截图、标注与贴图置顶工具](./assets/og.jpg)
+
 [简体中文](README.zh-CN.md) | [English](README.md)
 
 ShotMint 是一个极简的原生截图与标注工具，支持 macOS 和 Windows。它常驻托盘：按快捷键、选窗口或拖出选区、直接在截图上标注，然后复制、保存或贴图置顶——没有主窗口，也没有单独的编辑器。
