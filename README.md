@@ -25,7 +25,7 @@ ShotMint is a minimal, native screenshot and annotation tool for macOS and Windo
 - **Undo / redo:** covers both drawing and erasing.
 - **Pin to screen:** a borderless always-on-top window you can drag, zoom with the scroll wheel, copy with `⌘/Ctrl+C`, and close with a double-click, right-click, or `Esc`.
 - **Copy or save:** `Enter`, double-click, or `⌘/Ctrl+C` copies the PNG to the clipboard; `⌘/Ctrl+S` saves it as a file.
-- **Nested capture:** `⌘⇧A` / `Ctrl+Shift+A` captures the current selection together with its annotations and toolbar.
+- **Nested capture:** `⌘⇧X` / `Ctrl+Shift+X` captures the current selection together with its annotations and toolbar.
 - **Scroll capture:** grab a scrolling region manually or with auto-scroll, and stitch the frames into one tall PNG.
 - **Repeat capture:** after framing a region, click the loop button in the toolbar to close the selection and show a floating control bar that re-grabs the same spot on every shortcut press. The first shot is always saved (and copied if you prefer), later shots follow the mode shown on the bar, and `Esc` exits repeat capture from anywhere.
 - **Mouse pointer:** optionally keep the pointer position in the frame. It is baked in when the pixels are grabbed, so use a shortcut; it does not apply to single-window selection or stack in scroll capture.
@@ -38,9 +38,9 @@ ShotMint is a minimal, native screenshot and annotation tool for macOS and Windo
 
 | Action | macOS | Windows |
 | --- | --- | --- |
-| Area capture | `⌘⇧1` | `Ctrl+Shift+1` |
-| Scroll capture | `⌘⇧2` | `Ctrl+Shift+2` |
-| Nested capture (inside a shot) | `⌘⇧A` | `Ctrl+Shift+A` |
+| Area capture | `⌃⌘X` | `Ctrl+Alt+X` |
+| Scroll capture | `⌃⌘⇧X` | `Ctrl+Alt+Shift+X` |
+| Nested capture (inside a shot) | `⌘⇧X` | `Ctrl+Shift+X` |
 | Copy PNG and exit | `Enter` / double-click / `⌘C` | `Enter` / double-click / `Ctrl+C` |
 | Save PNG | `⌘S` | `Ctrl+S` |
 | Undo / redo | `⌘Z` / `⌘⇧Z` | `Ctrl+Z` / `Ctrl+Shift+Z` |
