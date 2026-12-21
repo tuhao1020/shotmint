@@ -51,4 +51,4 @@ Capture shortcuts can be changed or cleared in Settings.
 ## Platforms
 
 - macOS 14 or newer (Universal build for Apple Silicon and Intel).
-- Windows 10 or newer, 64-bit.
+- Windows 10 1809+ (2004+ / Windows 11 recommended), 64-bit. WebView2 Runtime required.

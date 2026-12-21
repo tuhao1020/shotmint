@@ -51,4 +51,4 @@ ShotMint 是一个极简的原生截图与标注工具，支持 macOS 和 Window
 ## 系统要求
 
 - macOS 14 或更高版本（Universal 构建，同时支持 Apple Silicon 与 Intel）。
-- Windows 10 或更高版本，64 位。
+- Windows 10 1809+（推荐 2004+ / Windows 11），64 位，需 WebView2 Runtime。
